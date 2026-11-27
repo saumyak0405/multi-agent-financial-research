@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+data/cache/
+*_backup_*/
+.coverage
+.ruff_cache/
+coverage.xml
+benchmark/review_sheet.md
